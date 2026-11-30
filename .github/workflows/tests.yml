@@ -16,3 +16,11 @@ jobs:
       - run: brew test-bot --only-cleanup-before
       - run: brew test-bot --only-setup
       - run: brew test-bot --only-tap-syntax
+  agent-sync:
+    # The formula as this commit has it installs from source and passes its own test.
+    runs-on: macos-latest
+    steps:
+      - uses: Homebrew/actions/setup-homebrew@main
+      - run: brew install --build-from-source kasakir-ai/tap/agent-sync
+      - run: brew test kasakir-ai/tap/agent-sync
+      - run: agent-sync --version
