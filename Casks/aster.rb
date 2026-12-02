@@ -1,6 +1,6 @@
 cask "aster" do
-  version "1.0.5"
-  sha256 "6fe5db3b035e6d1ceeae015ca75aa899761a861582b908cae8b7a2a0280b69ea"
+  version "1.0.6"
+  sha256 "32aa6c14999a74d656d47c97190e9248d582be9a641c9e106923aff0afefde37"
 
   url "https://github.com/Kasakir-AI/Aster/releases/download/v#{version}/Aster-#{version}.dmg"
   name "Aster"
