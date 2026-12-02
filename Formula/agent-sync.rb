@@ -16,7 +16,7 @@ class AgentSync < Formula
 
   def caveats
     <<~EOS
-      Install whatever else is missing (Claude Code, Codex, Cursor, Gemini CLI, Antigravity):
+      Install whatever else is missing (Claude Code, Codex, Cursor, Grok Build, Gemini CLI, Antigravity):
         agent-sync setup
       See what it would change:  agent-sync run --dry-run
       Schedule the daily upkeep: agent-sync install --launcher
