@@ -2,11 +2,14 @@
 
 Homebrew casks and formulae for Kasakir-AI apps and tools.
 
+> [!TIP]
+> **Aster Markdown is now on the Mac App Store!** Install it free below with Homebrew, or [get Aster Markdown on the Mac App Store](https://apps.apple.com/app/id6838112678) ($4.99) for automatic App Store updates and a direct way to support development.
+
 | Name | What it is |
 | --- | --- |
 | `update-workbench` | [Update Workbench](https://github.com/Kasakir-AI/UpdateWorkbench): finds and installs updates for Mac apps and Homebrew packages. |
 | `marmot` | [Marmot](https://github.com/Kasakir-AI/Marmot): free, open-source disk cleaner that shows everything before it touches anything. |
-| `aster` | [Aster](https://github.com/Kasakir-AI/Aster): Markdown editor with Finder Quick Look previews. |
+| `aster` | [Aster](https://github.com/Kasakir-AI/Aster): Markdown editor with Finder Quick Look previews (also on the [Mac App Store](https://apps.apple.com/app/id6838112678)). |
 | `packrat` | [Packrat](https://github.com/Kasakir-AI/Packrat): finds, downloads and organizes pictures and videos. |
 | `agent-sync` (formula) | [agent-sync](https://github.com/Kasakir-AI/agent-sync): keeps AI coding agents in step (Claude Code, Codex, Cursor, Gemini CLI, Antigravity): skills, agents, MCP servers, plugins and CLIs, once a day. |
 
@@ -57,6 +60,8 @@ brew install --cask kasakir-ai/tap/aster
 
 Requires macOS 14 (Sonoma) or later. The universal disk image is signed with Developer ID and notarized by Apple.
 
+**Also on the Mac App Store:** [Get Aster Markdown on the Mac App Store](https://apps.apple.com/app/id6838112678) ($4.99) — the same app with automatic App Store updates, and a direct way to support development. Keep only one edition installed (`brew uninstall --cask aster` before switching).
+
 ## Packrat
 
 ```sh
@@ -80,7 +85,7 @@ keeps working across upgrades. Settings live in `~/.config/agent-sync/config.tom
 
 ## Support
 
-These apps are free. If one helps you, star its repository, [buy me a coffee on Ko-fi](https://ko-fi.com/kasakir), or [sponsor on GitHub](https://github.com/sponsors/Kasakir-AI), once or monthly. Aster is also coming to the Mac App Store.
+These apps are free. If one helps you, [buy Aster on the Mac App Store](https://apps.apple.com/app/id6838112678), star a repository, [buy me a coffee on Ko-fi](https://ko-fi.com/kasakir), or [sponsor on GitHub](https://github.com/sponsors/Kasakir-AI), once or monthly.
 
 ## License
 
