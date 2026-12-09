@@ -3,8 +3,8 @@ class AgentSync < Formula
 
   desc "Keep AI coding agents in step: skills, plugins, MCP servers, memory and CLIs"
   homepage "https://github.com/Kasakir-AI/agent-sync"
-  url "https://github.com/Kasakir-AI/agent-sync/archive/refs/tags/v0.14.0.tar.gz"
-  sha256 "6af374047b538bc70b9cd00d0e66512c39dcde5885de11c3cea5600a30fc6fea"
+  url "https://github.com/Kasakir-AI/agent-sync/archive/refs/tags/v0.15.0.tar.gz"
+  sha256 "f719fe89a61a4502cc73ca5e7a9b4a6ecf6fc63210797c170f6d2e567afbe5a6"
   license "MIT"
 
   depends_on "node"
