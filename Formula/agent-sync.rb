@@ -16,10 +16,11 @@ class AgentSync < Formula
 
   def caveats
     <<~EOS
-      Install whatever else is missing (Claude Code, Codex, Cursor, Grok Build, Gemini CLI, Antigravity):
+      Install whatever else is missing (Claude Code, Codex, Cursor, Grok Build, Gemini CLI, Antigravity,
+      GitHub Copilot CLI):
         agent-sync setup
       See what it would change:  agent-sync run --dry-run
-      Schedule the daily upkeep: agent-sync install --launcher
+      Schedule the upkeep:       agent-sync install --launcher
       Change the settings:       agent-sync config
       What each agent loads:     agent-sync inventory
     EOS
