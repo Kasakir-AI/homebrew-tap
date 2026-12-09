@@ -11,7 +11,7 @@ Homebrew casks and formulae for Kasakir-AI apps and tools.
 | `marmot` | [Marmot](https://github.com/Kasakir-AI/Marmot): free, open-source disk cleaner that shows everything before it touches anything. |
 | `aster` | [Aster](https://github.com/Kasakir-AI/Aster): Markdown editor with Finder Quick Look previews (also on the [Mac App Store](https://apps.apple.com/app/id6838112678)). |
 | `packrat` | [Packrat](https://github.com/Kasakir-AI/Packrat): finds, downloads and organizes pictures and videos. |
-| `agent-sync` (formula) | [agent-sync](https://github.com/Kasakir-AI/agent-sync): keeps AI coding agents in step (Claude Code, Codex, Cursor, Gemini CLI, Antigravity): skills, agents, MCP servers, plugins and CLIs, once a day. |
+| `agent-sync` (formula) | [agent-sync](https://github.com/Kasakir-AI/agent-sync): keeps AI coding agents in step (Claude Code, Codex, Cursor, Grok Build, Gemini CLI, Antigravity, GitHub Copilot CLI): skills, subagents, MCP servers, instructions, plugins and CLIs, on a schedule. |
 
 ## Update Workbench
 
@@ -74,14 +74,14 @@ The Apple Silicon disk image is signed with Developer ID and notarized by Apple.
 
 ```sh
 brew install kasakir-ai/tap/agent-sync
-agent-sync setup                  # install Claude Code, Codex, Cursor Agent if missing
+agent-sync setup                  # install git, Node and the agent CLIs you choose
 agent-sync run --dry-run          # see what it would change; changes nothing
-agent-sync install --launcher     # run it once a day (and add a Desktop launcher)
+agent-sync install --launcher     # run it on a schedule (and add a Desktop launcher)
 ```
 
-A command-line tool for macOS and Linux. Update with `brew upgrade`; the daily schedule
+A command-line tool for macOS, Linux and Windows (this formula is for macOS and Linux). Update with `brew upgrade`; the daily schedule
 keeps working across upgrades. Settings live in `~/.config/agent-sync/config.toml`; see the
-[README](https://github.com/Kasakir-AI/agent-sync#configure).
+[README](https://github.com/Kasakir-AI/agent-sync#settings).
 
 ## Support
 
