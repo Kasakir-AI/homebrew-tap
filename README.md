@@ -79,7 +79,8 @@ agent-sync run --dry-run          # see what it would change; changes nothing
 agent-sync install --launcher     # run it on a schedule (and add a Desktop launcher)
 ```
 
-A command-line tool for macOS, Linux and Windows (this formula is for macOS and Linux). Update with `brew upgrade`; the daily schedule
+A command-line tool for macOS, Linux and Windows (this formula is for macOS and Linux). The install command trusts the formula, so the short name works after it:
+`brew upgrade agent-sync`. The daily schedule
 keeps working across upgrades. Settings live in `~/.config/agent-sync/config.toml`; see the
 [README](https://github.com/Kasakir-AI/agent-sync#settings).
 
