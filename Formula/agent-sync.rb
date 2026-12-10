@@ -8,7 +8,7 @@ class AgentSync < Formula
   license "MIT"
 
   depends_on "node"
-  depends_on "python@3.14"
+  depends_on "python@3.15"
 
   def install
     virtualenv_install_with_resources
