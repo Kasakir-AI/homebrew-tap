@@ -13,6 +13,8 @@ Homebrew casks and formulae for Kasakir-AI apps and tools.
 | `packrat` | [Packrat](https://github.com/Kasakir-AI/Packrat): finds, downloads and organizes pictures and videos. |
 | `agent-sync` (formula) | [agent-sync](https://github.com/Kasakir-AI/agent-sync): keeps AI coding agents in step (Claude Code, Codex, Cursor, Grok Build, Gemini CLI, Antigravity, GitHub Copilot CLI): skills, subagents, MCP servers, instructions, plugins and CLIs, on a schedule. |
 
+Every change to this tap downloads each Mac app and checks that it is signed with Developer ID and notarized by Apple.
+
 ## Update Workbench
 
 ```sh
