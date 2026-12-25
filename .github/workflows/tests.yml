@@ -24,3 +24,9 @@ jobs:
       - run: brew install --build-from-source kasakir-ai/tap/agent-sync
       - run: brew test kasakir-ai/tap/agent-sync
       - run: agent-sync --version
+  signatures:
+    # Every Mac app this tap installs is signed with Developer ID and notarized by Apple.
+    runs-on: macos-latest
+    steps:
+      - uses: Homebrew/actions/setup-homebrew@main
+      - run: '"$(brew --repository kasakir-ai/tap)/scripts/check-signatures.sh"'
